@@ -1,20 +1,9 @@
-# House-Prediction-Model-Integrated-with-News-awareness
-A machine learning project that investigates whether local news coverage carries information that helps predict residential house prices. As conventional models rely mainly on physical property characteristics, we ask whether the sentiment of local news coverage adds predictive power beyond these fundamentals.
+# Bangalore House Price Prediction
 
-So, our hypothesis is that it does predict better. To test this, we have two models that are trained and compared:
+Overview
 
-Model A (Baseline) – Price = f(house features)
-Model B (Enhanced) – Price = f(house features, news sentiment)
+This project aims to predict residential property prices in Bangalore, India, using machine learning techniques. By analyzing housing data and identifying patterns between property characteristics and their prices, the project explores how data-driven models can be used to estimate the market value of residential properties.
 
-# Methodolgy
-1.Data Colection
-2.News PreProcessing Pipeline
-3.Keyword Extraction
-4.Sentument Model( validation of sentiment model)
-5.Aggregation
-6.Model Training and Evaluation
+The project uses a dataset containing information about properties in Bangalore, including features such as location, total square footage, number of bedrooms, bathrooms, and other property characteristics.
 
-
-
-
- 
+The primary objective is to develop a machine learning model that can estimate house prices based on the features of a property.

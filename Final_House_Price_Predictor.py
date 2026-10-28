@@ -59,7 +59,8 @@ print(pd.DataFrame(results))
 
 
 best_name = max(fitted, key=lambda k: fitted[k].best_score_)
-best_model = fitted[best_name].best_estimator_  
+best_model = fitted[best_name].best_estimator_ 
+best_model.fit(x_train,y_train) 
 print("Best:", best_name)
 print("Test MAE:", mean_absolute_error(y_test, best_model.predict(x_test)))
 
